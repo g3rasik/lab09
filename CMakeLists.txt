@@ -20,7 +20,7 @@ set(PRINT_VERSION_STRING "v${PRINT_VERSION}")
 
 #подключение зависимостей через Hunter
 hunter_add_package(GTest)
-find_package(GTest CONFIG REQUIRED)
+# find_package(GTest CONFIG REQUIRED)
 
 add_library(print STATIC sources/print.cpp)
 
@@ -53,3 +53,4 @@ install(TARGETS print demo
 )
 install(DIRECTORY include/ DESTINATION include)
 install(EXPORT print-config DESTINATION cmake)
+include(CPack)
